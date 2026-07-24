@@ -11,4 +11,7 @@ public interface BookRepository extends JpaRepository<Book, Long> {
 
     // Automatically creates a query to find all books by a specific genre
     List<Book> findByGenre(String genre);
+
+    @Override
+    List<Book> findAll();
 }
